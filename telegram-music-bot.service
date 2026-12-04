@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram Music Bot (Group Voice Chat)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/telegram-music-bot
+ExecStart=/opt/telegram-music-bot/venv/bin/python main.py
+EnvironmentFile=/opt/telegram-music-bot/.env
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

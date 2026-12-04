@@ -1,0 +1,23 @@
+# Kredensial — JANGAN pernah di-commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# File unduhan / cache yt-dlp
+downloads/
+*.webm
+*.mp3
+*.m4a
+*.opus
+
+# Session Pyrogram (berisi login akun, sangat sensitif)
+*.session
+*.session-journal
+
+# Sistem
+.DS_Store
